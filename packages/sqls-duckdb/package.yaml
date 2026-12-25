@@ -9,7 +9,7 @@ languages:
 categories:
   - LSP
 source:
-  id: pkg:golang/github.com/daniel-m-campos/sqls@v0.2.48-duckdb.1
+  id: pkg:golang/github.com/daniel-m-campos/sqls@v0.2.48-duckdb.2
 bin:
   sqls: golang:sqls
 neovim:
